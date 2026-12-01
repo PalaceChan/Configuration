@@ -15,7 +15,7 @@
        "use": [{"model": "openai/gpt-6-luna", "variant": "high"}]},
 
       {"when": "Main workhorse for anything that doesn't fit luna's routing description",
-       "use": [{"model": "anthropic/claude-opus-5-5", "variant": "high"}],
+       "use": [{"model": "anthropic/claude-opus-5-5", "variant": "medium"}],
        "why": "the bulk of implementation goes here"}
     ]
   },
